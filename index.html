@@ -77,6 +77,14 @@
 </script>
 <link href="./statics/css/chat-widget.css" rel="stylesheet" type="text/css" />
 <meta property="og:image" content="https://kiwlmachine.com/uploadfile/2023/0330/20230330012844681.jpg" />
+<style id="mobile-fix">
+/* 移动端适配补丁 2026-12-03：swiper slide 固定 400px 撑出横向滚动 */
+@media (max-width: 767px) {
+  html, body { overflow-x: hidden !important; max-width: 100% !important; }
+  .swiper, .swiper-container { overflow: hidden !important; }
+  .swiper-slide { max-width: 100vw !important; }
+}
+</style>
 </head>
 <body>
 	<div id="header">
